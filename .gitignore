@@ -1,0 +1,6 @@
+app/config.php
+public/assets/uploads/*
+!public/assets/uploads/.gitkeep
+.vscode/
+Thumbs.db
+.DS_Store
