@@ -47,3 +47,28 @@ $siteName = 'وبلاگ شخصی من';
 <script src="assets/js/main.js"></script>
 </body>
 </html>
+<?php
+
+require __DIR__ . '/../app/bootstrap.php';
+
+?>
+<!DOCTYPE html>
+<html lang="<?= e(current_lang()) ?>" dir="<?= e(text_dir()) ?>">
+<head>
+    <meta charset="UTF-8">
+    <title><?= e(t('site_name')) ?></title>
+</head>
+<body>
+    <h1><?= e(t('welcome_title')) ?></h1>
+    <p><?= e(t('welcome_text')) ?></p>
+
+    <p>
+        زبان فعلی:
+        <?= e(current_lang()) ?>
+    </p>
+
+    <a href="<?= e(lang_url(opposite_lang())) ?>">
+        <?= e(t('switch_lang')) ?>
+    </a>
+</body>
+</html>
